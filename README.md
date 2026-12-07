@@ -16,7 +16,7 @@ class Profesor47:
     degree     = "M.Tech, Artificial Intelligence (2025 – present)"
     university = "Amrita Vishwa Vidyapeetham, Coimbatore"
     research   = ["video-to-audio generation", "sound event detection", "computer vision"]
-    building   = ["robot perception on Raspberry Pi", "deepfake detection", "full-stack ML apps"]
+    building   = ["robot perception on Raspberry Pi", "RL for navigation", "LLM agents", "deepfake detection"]
     currently  = "ImpactFormer: timing every hit in a silent video"
     open_to    = "research internships and ML / computer-vision engineering roles"
 ```
@@ -40,6 +40,17 @@ class Profesor47:
 </p>
 
 ImpactFormer fuses three frozen video encoders (Synchformer, DINOv2 and frame differences) at the true frame timestamps and predicts an explicit list of sound events. A differentiable renderer converts those events into the loudness envelope that conditions Video-Foley's audio generator, which is left unchanged. On the Greatest Hits test set it raises onset F1 at 25 ms from 0.388 to 0.647 with six times fewer parameters, and because each hit is a separate event, one sound can be deleted, moved or lengthened before the audio is generated again.
+
+## Machine learning studies
+
+Four self-contained studies across deep learning, reinforcement learning, LLM agents and data science. Each repository has runnable code, tests in CI, results measured by that code and a write-up of what the numbers show.
+
+<p align="center">
+  <a href="https://github.com/Profesor47/label-efficient-vision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/label-efficient-vision-dark.svg"><img src="assets/cards/label-efficient-vision-light.svg" width="49%" alt="Label-efficient vision: DINOv2 linear probe reaches 90.7 percent on CIFAR-10 with 10 labels per class"></picture></a>
+  <a href="https://github.com/Profesor47/ppo-robot-navigation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ppo-robot-navigation-dark.svg"><img src="assets/cards/ppo-robot-navigation-light.svg" width="49%" alt="PPO robot navigation: 83.6 percent success in dense unseen worlds"></picture></a>
+  <a href="https://github.com/Profesor47/data-analyst-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/data-analyst-agent-dark.svg"><img src="assets/cards/data-analyst-agent-light.svg" width="49%" alt="Data analyst agent built on the Claude API with sandboxed tools and a graded evaluation set"></picture></a>
+  <a href="https://github.com/Profesor47/co2-forecasting"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/co2-forecasting-dark.svg"><img src="assets/cards/co2-forecasting-light.svg" width="49%" alt="CO2 forecasting: Kalman gap filling and rolling-origin backtest, SARIMA MASE 0.51"></picture></a>
+</p>
 
 ## Projects
 

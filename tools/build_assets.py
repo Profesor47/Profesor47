@@ -295,6 +295,18 @@ def build_featured(theme):
 
 
 CARD_SPECS = [
+    ("label-efficient-vision", "DEEP LEARNING", "Label-Efficient Vision",
+     ["Frozen DINOv2 features vs a ResNet from scratch", "on CIFAR-10, from 1 to 4,500 labels per class."],
+     ["PyTorch", "DINOv2", "scikit-learn"], "90.7%", "acc · 10 labels/class", ("#22d3ee", "#0e7490")),
+    ("ppo-robot-navigation", "REINFORCEMENT LEARNING", "PPO Robot Navigation",
+     ["A from-scratch PPO policy steers a lidar rover", "to goals through cluttered, unseen worlds."],
+     ["PyTorch", "PPO", "NumPy"], "83.6%", "success · dense worlds", ("#4ade80", "#15803d")),
+    ("data-analyst-agent", "AGENTIC AI", "Data Analyst Agent",
+     ["Claude tool-use agent that writes and runs pandas", "in a sandbox, with traces and a graded eval set."],
+     ["Claude API", "Tool use", "pandas"], "14", "graded eval questions", ("#e879f9", "#a21caf")),
+    ("co2-forecasting", "DATA SCIENCE", "CO2 Forecasting",
+     ["Gap filling chosen by a masking experiment, then", "seven forecasters in a rolling-origin backtest."],
+     ["pandas", "statsmodels", "LightGBM"], "0.51", "MASE · SARIMA", ("#2dd4bf", "#0f766e")),
     ("autonomous-surveillance-robot", "ROBOTICS", "Surveillance Robot",
      ["Raspberry Pi rover: YOLOv8 person detection, a CNN", "intruder classifier, P-control tracking, obstacle stop."],
      ["Python", "PyTorch", "OpenCV", "Flask", "GPIO"], "", "", ("#34d399", "#047857")),
