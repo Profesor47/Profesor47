@@ -43,13 +43,16 @@ ImpactFormer fuses three frozen video encoders (Synchformer, DINOv2 and frame di
 
 ## Machine learning studies
 
-Four self-contained studies across deep learning, reinforcement learning, LLM agents and data science. Each repository has runnable code, tests in CI, results measured by that code and a write-up of what the numbers show.
+Seven self-contained studies across deep learning, language models, reinforcement learning, probabilistic robotics, trustworthy ML, LLM agents and data science. Each repository has runnable code, tests in CI, results measured by that code and a write-up of what the numbers show.
 
 <p align="center">
   <a href="https://github.com/Profesor47/label-efficient-vision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/label-efficient-vision-dark.svg"><img src="assets/cards/label-efficient-vision-light.svg" width="49%" alt="Label-efficient vision: DINOv2 linear probe reaches 90.7 percent on CIFAR-10 with 10 labels per class"></picture></a>
   <a href="https://github.com/Profesor47/ppo-robot-navigation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ppo-robot-navigation-dark.svg"><img src="assets/cards/ppo-robot-navigation-light.svg" width="49%" alt="PPO robot navigation: 83.6 percent success in dense unseen worlds"></picture></a>
   <a href="https://github.com/Profesor47/data-analyst-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/data-analyst-agent-dark.svg"><img src="assets/cards/data-analyst-agent-light.svg" width="49%" alt="Data analyst agent built on the Claude API with sandboxed tools and a graded evaluation set"></picture></a>
   <a href="https://github.com/Profesor47/co2-forecasting"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/co2-forecasting-dark.svg"><img src="assets/cards/co2-forecasting-light.svg" width="49%" alt="CO2 forecasting: Kalman gap filling and rolling-origin backtest, SARIMA MASE 0.51"></picture></a>
+  <a href="https://github.com/Profesor47/python-code-gpt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/python-code-gpt-dark.svg"><img src="assets/cards/python-code-gpt-light.svg" width="49%" alt="Python Code GPT: a GPT and tokenizer from scratch reaching 1.23 bits per byte on held-out Python"></picture></a>
+  <a href="https://github.com/Profesor47/robot-state-estimation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/robot-state-estimation-dark.svg"><img src="assets/cards/robot-state-estimation-light.svg" width="49%" alt="Robot state estimation: EKF, UKF and particle filters compared over 100 Monte Carlo runs"></picture></a>
+  <a href="https://github.com/Profesor47/reliable-vision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/reliable-vision-dark.svg"><img src="assets/cards/reliable-vision-light.svg" width="49%" alt="Reliable vision: calibration, conformal prediction sets and unseen-class detection"></picture></a>
 </p>
 
 ## Projects
