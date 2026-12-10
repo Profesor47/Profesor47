@@ -43,7 +43,7 @@ ImpactFormer fuses three frozen video encoders (Synchformer, DINOv2 and frame di
 
 ## Machine learning studies
 
-Eight self-contained studies across deep learning, language models, reinforcement learning, probabilistic robotics, trustworthy ML, LLM agents, data science and experimentation. Each repository has runnable code, tests in CI, results measured by that code and a write-up of what the numbers show.
+Nine self-contained studies across deep learning, generative models, language models, reinforcement learning, probabilistic robotics, trustworthy ML, LLM agents, data science and experimentation. Each repository has runnable code, tests in CI, results measured by that code and a write-up of what the numbers show.
 
 <p align="center">
   <a href="https://github.com/Profesor47/label-efficient-vision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/label-efficient-vision-dark.svg"><img src="assets/cards/label-efficient-vision-light.svg" width="49%" alt="Label-efficient vision: DINOv2 linear probe reaches 90.7 percent on CIFAR-10 with 10 labels per class"></picture></a>
@@ -54,6 +54,7 @@ Eight self-contained studies across deep learning, language models, reinforcemen
   <a href="https://github.com/Profesor47/robot-state-estimation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/robot-state-estimation-dark.svg"><img src="assets/cards/robot-state-estimation-light.svg" width="49%" alt="Robot state estimation: EKF, UKF and particle filters compared over 100 Monte Carlo runs"></picture></a>
   <a href="https://github.com/Profesor47/reliable-vision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/reliable-vision-dark.svg"><img src="assets/cards/reliable-vision-light.svg" width="49%" alt="Reliable vision: calibration, conformal prediction sets and unseen-class detection"></picture></a>
   <a href="https://github.com/Profesor47/ab-testing-statistics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ab-testing-statistics-dark.svg"><img src="assets/cards/ab-testing-statistics-light.svg" width="49%" alt="A/B testing statistics: daily peeking raises false positives from 5 to 27 percent"></picture></a>
+  <a href="https://github.com/Profesor47/diffusion-from-scratch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/diffusion-from-scratch-dark.svg"><img src="assets/cards/diffusion-from-scratch-light.svg" width="49%" alt="Diffusion from scratch: class-conditional DDPM on MNIST reaching FID 6.0, against 7.5 for real digits"></picture></a>
 </p>
 
 ## Projects
